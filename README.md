@@ -134,7 +134,7 @@ Las contribuciones son bienvenidas. Para contribuir:
 
 ## 📄 Licencia
 
-Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto es de código abierto y está disponible bajo los términos que el autor considere apropiados.
 
 ## 👨‍💻 Autor
 
